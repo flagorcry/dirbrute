@@ -1,0 +1,1 @@
+dirbrute e uma ferramente basica de brute_force para encontrar diretorios. Sao passados 2 argumentos na linha de comando (url, wordlist) onde vai ser retornado o status code, se diferente de 400. Escrita em python e basica.Para fins educacionais.
